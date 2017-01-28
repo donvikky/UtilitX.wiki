@@ -1,0 +1,2 @@
+#About 
+Utilitx is an App that enables the purchase of power tokens from the Abuja Electricity Distribution Company. Rather than visiting a PHCN office, electricity customers in the AEDC zone can download the app and purchase eectricity using their debit / credit cards.
